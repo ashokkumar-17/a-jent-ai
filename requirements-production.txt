@@ -1,0 +1,5 @@
+-r requirements.txt
+
+# Production WSGI servers. Windows local development still uses python dashboard/app.py.
+gunicorn>=22.0.0
+waitress>=3.0.0

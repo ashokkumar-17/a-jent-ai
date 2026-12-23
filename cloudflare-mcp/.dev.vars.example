@@ -1,0 +1,2 @@
+# Local-only test token. Use a different random value in production.
+A_JENT_MCP_TOKEN=replace-with-a-long-random-secret

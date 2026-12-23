@@ -1,0 +1,36 @@
+# Copy to config.yaml for local overrides. Keep credentials in the ignored
+# local config or environment; never commit them.
+mongodb_uri: ""
+default_user_id: 1
+similarity_threshold: 0.12
+title_boost_multiplier: 1.0
+level_filters: []
+prefer_remote: true
+preferred_locations: []
+check_interval_hours: 3
+resume_path: ""
+sendgrid_api_key: ""
+gmail_address: ""
+gmail_app_password: ""
+gmail_to_address: ""
+force_direct_gmail: false
+zapier_webhook_url: ""
+telegram_bot_token: ""
+telegram_chat_id: ""
+discord_webhook_url: ""
+greenhouse_company_slugs: []
+lever_company_slugs: []
+browser_enabled: false
+browser_headless: true
+indeed_query: "software engineer intern"
+indeed_location: "India"
+unstop_include_hackathons: true
+auto_apply_enabled: false
+auto_apply_threshold: 0.8
+auto_apply_platforms: []
+cover_letter_template: ""
+cashfree_app_id: ""
+cashfree_secret_key: ""
+cashfree_env: "sandbox"
+subscription_amount: 0
+subscription_required: false
